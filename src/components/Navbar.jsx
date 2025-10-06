@@ -13,7 +13,9 @@ export default function Navbar() {
     >
       <Link to="/">Inicio</Link>
       <Link to="/contacto">Contacto</Link>
-      <Link to="/servicios">Servicios</Link> {/* Nuevo link */}
+      <Link to="/servicios">Servicios</Link> 
+      <Link to="/api">API</Link>
+
     </nav>
   );
 }

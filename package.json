@@ -1,8 +1,8 @@
 {
-  "name": "tp4-lenguajes-iv",
+  "name": "tp5-lenguajes-iv",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://Santy25093.github.io/Tp-4-Lenguajes-4",
+  "homepage": "https://Santy25093.github.io/Tp-5-Lenguajes-4",
   "dependencies": {
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
